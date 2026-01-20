@@ -1,2 +1,3 @@
-# hello-world
-This repository is for practicing the GitHub Flow
+Hello World
+I am Anele Nkukwana, an aspiring tech whiz.
+Only by trusting in god will we make it!
